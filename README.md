@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 1 | 0 | 0 | 1 |
+| 2 | 0 | 1 | 1 |
 
 ## Activity
 
@@ -15,15 +15,15 @@
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-30 | 1 |
+| 2026-12-30 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Hash Table | 1 | 100% |
-| Sliding Window | 1 | 100% |
-| String | 1 | 100% |
+| String | 2 | 100% |
+| Hash Table | 1 | 50% |
+| Sliding Window | 1 | 50% |
 
 ## Topics
 
@@ -31,5 +31,5 @@
 | --- | ---: |
 | [Hash Table](Topics/hash-table/) | 1 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
-| [String](Topics/string/) | 1 |
+| [String](Topics/string/) | 2 |
 <!---LeetHub Summary End-->
